@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>upload</title>
+</head>
+<body>
+
+<fieldset>
+    <legend>upload (Router / Handler)</legend>
+    <form action="http://localhost:8080/rh/ajouterLangue" method="post" enctype="multipart/form-data">
+        <label >Fichier : </label> <input type="file" name="fichierLangue" id="fichierLangue">
+        <label>Langue : </label> <input type="text" name="langue" id="langue">
+        <button type="submit">uploader</button>
+    </form>
+</fieldset>
+
+
+<fieldset>
+    <legend>upload2 (@RestController)</legend>
+    <form action="http://localhost:8080/ajouterLangue" method="post" enctype="multipart/form-data">
+        <label >Fichier : </label> <input type="file" name="fichierLangue" id="fichierLangue">
+        <label>Langue : </label> <input type="text" name="langue" id="langue">
+        <button type="submit">uploader</button>
+    </form>
+</fieldset>
+
+</body>
+</html>
